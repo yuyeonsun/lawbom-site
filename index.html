@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>로봄 LAWBOM | 법률사무소를 위한 AI 직원</title>
+<meta name="description" content="로봄은 법률사무소를 위한 AI 직원 서비스입니다. 에디는 사무소를 알리고, 보미는 밤·주말 첫 상담을 받고, 페리는 기일과 자료를 정리합니다. 변호사님은 같은 시간에 사건을 더 볼 여유를 얻습니다.">
+<link rel="canonical" href="https://lawbomai.com/">
+<meta property="og:title" content="로봄 LAWBOM — 같은 시간에 사건을 더 볼 여유">
+<meta property="og:description" content="알리고, 받고, 정리하는 일을 AI 직원 세 명이 나눠 맡습니다.">
+<meta property="og:url" content="https://lawbomai.com/">
+<meta property="og:image" content="https://lawbomai.com/img/trio.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":"로봄 (LAWBOM)","alternateName":"LAWBOM","url":"https://lawbomai.com/","serviceType":"법률사무소 마케팅·상담 접수·사건 정리 AI 직원 서비스","audience":{"@type":"Audience","audienceType":"변호사, 법률사무소, 법무법인"},"areaServed":"KR","description":"에디(마케팅), 보미(첫 상담 접수), 페리(기일·자료 정리) 세 AI 직원이 법률사무소의 알리기·받기·정리하기를 돕는 서비스. 법률 판단과 공개·발송은 변호사가 확인한 뒤에만 이루어진다.","provider":{"@type":"Organization","name":"크리애드","alternateName":"CREAD","url":"https://cread.kr/","telephone":"+82-10-2068-2055","email":"gndesigner13@naver.com","address":{"@type":"PostalAddress","streetAddress":"인천타워대로 323, A동 801-802호 AB-024","addressLocality":"연수구","addressRegion":"인천광역시","addressCountry":"KR"},"sameAs":["https://pf.kakao.com/_Zxgxakn"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ko","mainEntity":[
+{"@type":"Question","name":"로봄 사전 신청은 무엇인가요, 신청하면 바로 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"로봄은 지금 먼저 써 보실 사무소를 모시고 있어요. 신청해 주신 사무소 중 몇 곳만 골라 순서대로 연락드리고, 서로 비밀을 지키기로 약속한 뒤 사무소에 맞게 세팅해 드려요. 써 보시며 불편한 점을 알려 주시면 바로 고쳐 드리며 함께 다듬어 가요. 베타 3개월 동안 AI 직원 프로그램과 광고 운영 대행 기본 패키지, 약 1,000만 원 상당을 무료로 드리고, 홈페이지 제작비와 광고 집행에 들어가는 실비(광고비·서버비 등)만 받아요. AI 사용량은 매달 기본 한도까지 포함되고, 한도를 넘는 사용은 미리 충전해 두신 금액에서 빠져요. 한도와 잔액이 줄면 미리 알려 드려요."}},
+{"@type":"Question","name":"로봄 법률 마케팅 상담은 무료인가요, 어떤 순서로 진행되나요?","acceptedAnswer":{"@type":"Answer","text":"네, 로봄의 첫 상담은 무료입니다. 카카오톡 채널 '크리애드', 전화, 메일 중 편한 경로로 문의하시면 현재 사무소 채널 상태와 주력 사건 분야를 먼저 살펴본 뒤, 1차 온라인 미팅(또는 사전 예약 방문 상담)에서 타깃과 예산에 맞는 운영 방향을 안내해 드립니다."}},
+{"@type":"Question","name":"로봄에서는 숏폼 영상 제작만 따로 맡길 수도 있나요?","acceptedAnswer":{"@type":"Answer","text":"네, 가능합니다. 로봄은 월간 채널 운영 외에도 변호사 숏폼(릴스·쇼츠) 제작이나 단기 캠페인만 단독으로 진행할 수 있으며, 기존 사무소 톤에 맞춰 기획부터 촬영·편집까지 한 번에 맡기실 수 있습니다."}},
+{"@type":"Question","name":"변호사님이 영상에 직접 얼굴을 내야 하나요?","acceptedAnswer":{"@type":"Answer","text":"필수는 아닙니다. 변호사님이 직접 출연하시면 신뢰가 빠르게 쌓이지만, 재판 일정 등으로 출연이 부담스러우실 경우 직원 참여나 캐릭터·모션·음성 내레이션 중심 포맷으로도 전문성이 드러나는 콘텐츠를 제작합니다."}},
+{"@type":"Question","name":"로봄은 대한변협 변호사 광고 규정을 어떻게 지키나요?","acceptedAnswer":{"@type":"Answer","text":"로봄은 법률사무소·법무법인 전용 기준을 바탕으로 기획 단계부터 금지·주의 표현(결과 보장·최고·부당 비교 등)을 먼저 점검합니다. 모든 콘텐츠와 광고 문안은 발행 전 반드시 변호사님의 최종 확인을 거쳐 안전하게 집행합니다."}},
+{"@type":"Question","name":"1인 변호사 사무소와 중대형 법무법인 모두 진행할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네, 가능합니다. 로봄은 사무소 규모에 맞춰 천편일률적인 상품을 권하지 않고, 1인 사무소는 주력 1~2개 분야의 수임 전환 동선에 집중하며 법무법인은 팀별 전문 분야 분리와 통합 브랜딩을 중심으로 운영합니다."}},
+{"@type":"Question","name":"로봄의 법률 마케팅 비용은 어떻게 정해지나요?","acceptedAnswer":{"@type":"Answer","text":"진행하시는 채널 범위(유튜브·숏폼·블로그·광고 대행)와 제작 편수, 사무소 목표에 따라 달라집니다. 로봄은 정해진 일괄 단가 대신 현재 단계에서 가장 효율이 높은 구성과 예산을 먼저 제안해 드립니다."}},
+{"@type":"Question","name":"마케팅 진행 결과 보고는 어떤 방식으로 받나요?","acceptedAnswer":{"@type":"Answer","text":"로봄은 단순 노출 수나 클릭 수만 나열하지 않고 조회수·유입·실제 상담 문의 전환 흐름과 다음 달 개선 방향을 정리한 리포트를 정기적으로 전달합니다. 매달 어떤 주제가 수임 문의로 이어졌는지 한눈에 확인하실 수 있습니다."}},
+{"@type":"Question","name":"로봄 계약 기간과 중도 해지, 자료 처리 기준은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"로봄 기본 운영은 월 단위로 진행하며 첫 달에 채널 세팅 작업이 들어갑니다. 세팅비는 작업을 시작한 뒤에는 환불되지 않으며, 해지하실 때는 한 달 전에 말씀해 주시면 다음 달부터 운영이 종료됩니다. 계약 종료 후 보관하던 자료 사본은 모두 삭제하며, 단기 프로젝트로 먼저 진행한 뒤 월 운영으로 전환하실 수도 있습니다."}}
+]}
+</script>
+</head>
+<body>
+<div class="splash" aria-hidden="true"><div class="sp-logo"><span class="sp-l"><img src="img/logo-l.png" alt=""></span><img class="sp-o" src="img/logo-o.png" alt=""><span class="sp-r"><img src="img/logo-r.png" alt=""></span></div></div>
+<a class="sr" href="#main">본문 바로가기</a>
+<header class="hd" id="hd">
+  <a class="logo" href="#top" aria-label="로봄 처음으로"><img src="img/logo.png" alt="lawbom" width="1200" height="244"></a>
+  <nav class="gnb" id="gnb" aria-label="메인 메뉴">
+    <a href="#crew">AI 직원</a><a href="#work">하는 일</a><a href="#safe">안심 기준</a><a href="magazine/index.html">매거진</a><a href="#faq">자주 묻는 질문</a><a class="gnb-cta" href="#ask">사전 신청하기</a>
+  </nav>
+  <a class="hd-cta" href="#ask">사전 신청</a>
+  <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-controls="gnb" aria-expanded="false"><i></i><i></i><i></i></button>
+</header>
+
+<main id="main">
+<!-- 1. 첫 화면 -->
+<section class="intro" id="top" aria-labelledby="introT">
+  <span class="swoosh" aria-hidden="true"><i></i><i></i></span>
+  <p class="intro-k">같은 시간에 사건을 더 볼 여유</p>
+  <h1 id="introT" class="intro-logo big"><span class="sr">로봄 — 법률사무소를 위한 AI 직원</span><img class="lg" src="img/logo.png" alt="" aria-hidden="true" width="1200" height="244"></h1>
+  <div class="trio" aria-hidden="true">
+    <span class="c c1"><video class="hv" src="img/hero3-edi.mp4" poster="img/hero3-edi.jpg" muted loop playsinline autoplay preload="auto"></video></span><span class="c c2"><video class="hv" src="img/hero3-peri.mp4" poster="img/hero3-peri.jpg" muted loop playsinline autoplay preload="auto"></video></span><span class="c c3"><video class="hv" src="img/hero3-bomi.mp4" poster="img/hero3-bomi.jpg" muted loop playsinline autoplay preload="auto"></video></span>
+  </div>
+  <p class="intro-sub">변호사님이 변론하는 동안,<br>사무소 나머지 일은 <b>에디 · 페리 · 보미</b>가 해요</p>
+  <a class="btn intro-btn" href="#ask">사전 신청하기</a>
+  <a class="mcta" href="#ask">사전 신청하기</a>
+  <p class="beta-note">베타 사무소는 3개월간 <b>약 1,000만 원 상당</b>을 무료로 이용해요</p>
+  <a class="down" href="#crew" aria-label="아래로 내려 보기"><svg viewBox="0 0 24 24"><path d="M6 8l6 6 6-6M6 13l6 6 6-6"/></svg></a>
+</section>
+<div class="fab"><a class="fab-ask" href="#ask" aria-label="사전 신청"><img src="img/mark-o.png" alt=""><span>신청</span></a><a class="fab-top" href="#top" aria-label="맨 위로">↑</a></div>
+
+<!-- 2. AI 직원 소개 -->
+<section class="crew" id="crew" aria-labelledby="crewT">
+  <p class="huge" aria-hidden="true"><span>LAWBOM CREW</span></p>
+  <div class="crew-in">
+    <h2 id="crewT" class="rv"><b>에디 · 페리 · 보미</b>가<br>사무소에 출근합니다</h2>
+    <p class="rv">말만 그럴듯한 AI 말고,<br>법률사무소 실무를 아는 직원 셋이에요</p>
+    <ul class="cards3 rv"><li class="cc cc-edi"><span class="cc-v"><video class="mv" src="img/hero-edi.mp4" poster="img/hero-edi.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></span><div class="cc-t"><small>규정부터 챙기는 마케터</small><b>에디</b><p>금지 표현은 먼저 거르고, AI가 인용하는 글을 써요</p><span class="cc-tags"><i>#광고 규정 먼저 점검</i><i>#AI가 인용하는 글</i><i>#매거진·블로그·숏폼</i></span></div></li><li class="cc cc-peri"><span class="cc-v"><video class="mv" src="img/hero-peri.mp4" poster="img/hero-peri.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></span><div class="cc-t"><small>기일부터 챙기는 패러리걸</small><b>페리</b><p>증거엔 갑호증 번호, 보정명령엔 D-day</p><span class="cc-tags"><i>#갑호증 번호 자동</i><i>#보정명령 D-day</i><i>#증거목록 PDF</i></span></div></li><li class="cc cc-bomi"><span class="cc-v"><video class="mv" src="img/hero-bomi.mp4" poster="img/hero-bomi.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></span><div class="cc-t"><small>밤에도 깨어 있는 돌보미</small><b>보미</b><p>밤사이 온 상담, 아침엔 정리돼서 도착</p><span class="cc-tags"><i>#밤사이 상담 정리</i><i>#"제 사건 언제 끝나요?"</i><i>#다국어 안내</i></span></div></li></ul>
+    <div class="cc-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- 3. 하는 일 (휴대폰 화면) -->
+<section class="work" id="work" aria-labelledby="workT">
+  <div class="work-head">
+    <h2 id="workT" class="rv">변호사님은<br><em>변론과 판단만</em> 하세요</h2>
+    <p class="rv">초안 잡고, 자료 정리하고, 안내하는 일은<br>셋이 먼저 끝내 놓고 결재만 여쭤봐요</p>
+  </div>
+  <p class="shot-note">휴대폰 속 화면은 실제 로봄 앱 모양이에요.<br>사건 내용과 숫자는 이해를 돕기 위한 예시예요.</p>
+
+  <article class="feat" aria-labelledby="fBomi">
+    <div class="feat-t">
+      <span class="who"><video class="mv" src="img/bomi-night.mp4" poster="img/bomi-night.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></span>
+      <p class="tag t-bomi">보미 · 돌보미</p>
+      <h3 id="fBomi" class="rv">밤 11시에 온 의뢰인,<br><em>아침 9시면 딴 데 갑니다</em></h3>
+      <p class="rv">그래서 보미가 먼저 받아요. 퇴근 뒤·주말에 온 첫 상담도 무슨 일인지 차분히 듣고, 사건·날짜·먼저 볼 것으로 정리해 아침에 변호사님 화면에 올려 드려요. 수임 뒤에는 의뢰인이 '내 사건' 화면에서 진행 단계를 직접 봐서 "제 사건 언제 끝나요?" 전화도 줄어요.</p>
+      <p class="m-sub">밤사이 온 상담을 보미가 먼저 받아<br>아침엔 정리된 채로 도착해요</p>
+      <ul class="pts rv"><li>전화번호·실명 같은 개인정보는 가려서 처리</li><li>법률 판단은 하지 않고 접수와 정리까지만</li></ul>
+    </div>
+    <div class="phone app a-bomi rv" aria-label="보미 실제 앱 화면 예시"><div class="ap-hd"><span class="ap-sw">⇄</span><span class="ap-me"><img src="img/bomi-lamp-cut.webp" alt=""><b>보미</b></span><span class="ap-lang">🌐 한국어</span><span class="ap-st">밤에도 상담 받는 중 🌙</span></div><div class="ph-body chat"><p class="tm">밤 11:42 · 새 상담</p><p class="m">안녕하세요! 옆에서 챙겨 주는 친구, 돌보미 보미예요. 늦은 시간도 괜찮아요. 어떤 일로 오셨어요?</p><p class="m me">남편이 이혼 소장을 보냈어요. 어떻게 해야 할지 모르겠어요</p><p class="m">많이 놀라셨겠어요. 받으신 날짜와 법원 이름만 알려 주시면 변호사님께 바로 정리해 드릴게요.</p><p class="m me">12월 11일, 서울가정법원이요</p><div class="card"><b>📋 상담 정리 → 변호사님께</b><ul><li>사건: 이혼 (소장 받음)</li><li>받은 날: 12월 11일 · 서울가정법원</li><li>먼저 볼 것: 답변서 기한 확인</li><li>연락처: 010-****-**21 <s>가려서 보관</s></li></ul><span class="ok">내일 아침 변호사님 화면에 도착</span></div><p class="m">내일 아침 변호사님이 먼저 연락드릴 거예요. 오늘은 편히 쉬세요 🌙</p></div><div class="ap-in"><span>보미에게 말씀해 주세요</span><i>↑</i></div><p class="ap-ft">보미는 상담 접수를 돕는 안내 비서예요. 법률 판단은 변호사가 직접 해요.</p><nav class="ap-tabs" aria-hidden="true"><span class="on"><i>💬</i>대화</span><span><i>🧭</i>둘러보기</span><span><i>🗃️</i>보관함</span><span><i>👤</i>나</span></nav></div>
+  </article>
+
+  <article class="feat flip" aria-labelledby="fPeri">
+    <div class="feat-t">
+      <span class="who"><video class="mv" src="img/peri-cal.mp4" poster="img/peri-cal.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></span>
+      <p class="tag t-peri">페리 · 패러리걸</p>
+      <h3 id="fPeri" class="rv">기일과 자료는<br><em>더 빨리 정리합니다</em></h3>
+      <p class="rv">출근하면 오늘 챙길 새 상담과 다가오는 기일·기한을 먼저 알려 드려요. 의뢰인이 보낸 자료는 날짜순으로 묶고, 초안은 1차로 검토해 둬요.</p>
+      <p class="m-sub">오늘 챙길 상담·기일을 먼저 알리고<br>초안은 1차로 검토해 둬요</p>
+      <ul class="pts rv"><li>보미가 받은 상담을 이어받아 요약</li><li>정리·초안까지만, 결정과 제출은 변호사님이</li></ul>
+    </div>
+    <div class="phone app a-peri rv" aria-label="페리 실제 앱 화면 예시"><div class="ap-hd"><span class="ap-sw">⇄</span><span class="ap-me"><img src="img/peri-laptop-cut.webp" alt=""><b>페리</b></span><span class="ap-st">오늘 일 정리 중 📋</span></div><div class="ph-body chat"><p class="tm">오전 8:30</p><p class="m">좋은 아침이에요, 변호사님! 밤사이 보미가 새 상담 3건을 받아 뒀어요.</p><div class="card"><b>📋 오늘 챙길 일</b><ul class="todo"><li><i>🌱</i>새 상담 3건 · 이혼 2 · 상속 1 <s>보미 접수</s></li><li><i>📅</i>12월 16일 조정기일 <em class="d">D-2</em></li><li><i>📅</i>12월 18일 준비서면 기한 <em class="d g">D-4</em></li><li><i>📂</i>의뢰인 자료 15건 날짜순 정리 <em class="d ok2">완료</em></li></ul></div><p class="m me">준비서면 초안 봐 줘</p><p class="m">1차로 봤어요. 확인하실 곳은 2군데예요.</p><div class="card"><b>🔍 초안 1차 검토</b><ul><li>3쪽: 날짜가 증거 목록과 달라요 <s>3월 4일 ↔ 3월 14일</s></li><li>5쪽: 갑 제7호증 인용이 빠졌어요</li></ul><span class="btns"><button type="button" tabindex="-1">고친 곳 보기</button></span></div><span class="qr"><u>의뢰인에게 자료 요청</u><u>오늘 일정 보기</u></span></div><div class="ap-in"><span>페리에게 말씀해 주세요</span><i>↑</i></div><p class="ap-ft">페리는 초안·검토·정리까지 해요. 법률 판단은 사람이 해요.</p><nav class="ap-tabs" aria-hidden="true"><span class="on"><i>💬</i>대화</span><span><i>🧭</i>둘러보기</span><span><i>🗃️</i>보관함</span><span><i>👤</i>나</span></nav></div>
+  </article>
+
+  <article class="feat" aria-labelledby="fEdi">
+    <div class="feat-t">
+      <span class="who"><video class="mv" src="img/edi-chart.mp4" poster="img/edi-chart.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></span>
+      <p class="tag t-edi">에디 · 마케터</p>
+      <h3 id="fEdi" class="rv">AI 답변에도<br><em>더 많이 알립니다</em></h3>
+      <p class="rv">의뢰인은 이제 AI에게 먼저 변호사를 물어요. 에디는 홈페이지·매거진·블로그·숏폼에 사무소가 잘 읽히도록 글과 영상을 준비하고, 광고 규정에 걸릴 표현은 먼저 걸러요.</p>
+      <p class="m-sub">AI가 사무소를 찾을 수 있게 글을 쓰고<br>광고 규정은 먼저 걸러요</p>
+      <ul class="pts rv"><li>변호사님은 [확인]이나 [수정 요청]만</li><li>확인한 글만 공개돼요</li></ul>
+    </div>
+    <div class="phone app a-edi rv" aria-label="에디 실제 앱 화면 예시"><div class="ap-hd"><span class="ap-sw">⇄</span><span class="ap-me"><img src="img/edi-laptop-cut.webp" alt=""><b>에디</b></span><span class="ap-st">열심히 쓰는 중 ✍️</span></div><div class="ph-body chat"><p class="m">변호사님, 이번 주 글 초안이 나왔어요.</p><div class="card"><b>📝 확인 기다리는 글</b><p class="ct">협의이혼과 재판이혼, 기간과 절차는 어떻게 다를까?</p><p class="ch">홈페이지 매거진 · 블로그 · 숏폼</p><p class="flag">⚠️ 광고 규정에 걸릴 수 있는 표현 1개<br><del>무조건 해결</del> → <ins>절차를 함께 안내</ins></p><span class="btns"><button type="button" tabindex="-1">확인</button><button type="button" tabindex="-1" class="ghost">수정 요청</button></span></div><p class="m">확인해 주셔서 매거진과 블로그에 올렸어요. 숏폼은 내일 오전에 올라가요.</p><div class="card"><b>📈 이번 달 알림 보고</b><ul><li>AI 답변에 사무소가 나온 질문 <em class="up">4개 → 9개</em></li><li>매거진을 보고 온 상담 문의 <em class="up">+5건</em></li></ul></div></div><div class="ap-in"><span>에디에게 말씀해 주세요</span><i>↑</i></div><p class="ap-ft">에디는 글·영상 초안과 표현 점검까지 해요. 공개는 변호사님 확인 뒤에만 돼요.</p><nav class="ap-tabs" aria-hidden="true"><span class="on"><i>💬</i>대화</span><span><i>🧭</i>둘러보기</span><span><i>🗃️</i>보관함</span><span><i>👤</i>나</span></nav></div>
+  </article>
+</section>
+
+<!-- 4. 아침마다 한 장으로 -->
+<section class="flow" aria-labelledby="flowT">
+  <div class="flow-in">
+    <h2 id="flowT" class="rv">매일 달라지는 사무소 흐름도<br>아침마다 한 장으로 볼 수 있어요</h2>
+    <div class="cards">
+      <div class="fc f1 rv"><small>새 상담</small><b>밤사이 3건</b><p>보미가 받아 정리했어요</p><span class="pill">확인하기</span></div>
+      <div class="fc f2 rv"><small>기일·기한</small><b>7일 안 5건</b><p class="bars"><i style="--h:40%"></i><i style="--h:70%"></i><i style="--h:55%"></i><i style="--h:90%" class="hi"></i><i style="--h:35%"></i></p><span class="dd">가장 가까운 조정기일 D-2</span></div>
+      <div class="fc f3 rv"><small>확인 기다리는 글</small><b>2편</b><p>매거진 1 · 블로그 1</p><span class="prog"><i style="width:70%"></i></span><span class="dd">이번 주 발행 70% 준비</span></div>
+      <div class="fc f4 rv"><small>광고 문구 점검</small><b>걸린 표현 2개</b><p><del>최고</del> <del>보장</del> → 대신 쓸 말 제안</p></div>
+      <div class="fc f5 rv"><small>의뢰인 자료</small><b>15건 날짜순 정리</b><p>사진·문자·계좌 내역</p></div>
+      <div class="fc f6 rv"><small>월간 보고</small><b>문의 → 상담 → 수임</b><p class="line"><svg viewBox="0 0 120 40" aria-hidden="true"><path d="M4 34 L34 26 L64 28 L94 14 L116 6"/><circle cx="116" cy="6" r="4"/></svg></p><span class="dd">AI 답변 노출과 함께 봐요</span></div>
+    </div>
+    <p class="cap rv">화면 속 숫자와 내용은 이해를 돕기 위한 예시예요.</p>
+  </div>
+</section>
+
+<!-- 5. 그리고 한 곳에서 -->
+<section class="all" id="all" aria-labelledby="allT">
+  <div class="all-stage">
+    <div class="phone big" aria-hidden="true">
+      <div class="words" id="words"><span>그리고</span><span>사무소에</span><span>필요한</span><span>일은</span><span>한 곳에서!</span></div>
+      <div class="menu" id="menu">
+        <p class="menu-h"><b>LAWBOM</b><small>법률사무소 다온 (예시)</small></p>
+        <ul>
+          <li><i>🏠</i>AI 대비 홈페이지</li><li><i>📰</i>매거진·블로그</li><li><i>🎬</i>숏폼·카드뉴스</li><li><i>🔎</i>광고 문구 점검</li>
+          <li><i>🌙</i>24시간 상담 접수</li><li><i>📂</i>의뢰인 '내 사건'</li><li><i>📅</i>기일·기한 알림</li><li><i>📊</i>데일리·월간 보고</li><li><i>🌐</i>다국어 상담</li>
+        </ul>
+        <div class="mtoday"><b>오늘 한눈에</b><span><em>3</em>새 상담</span><span><em>D-2</em>조정기일</span><span><em>2</em>확인할 글</span></div>
+      </div>
+    </div>
+    <div class="all-t">
+      <h2 id="allT" class="rv">필요한 일만<br>쉽고 빠르게</h2>
+      <p class="rv">홈페이지부터 상담 접수, 의뢰인 안내, 보고서까지<br>로봄 하나로 이어져요</p>
+      <ul class="list rv"><li>의뢰인은 링크 하나로 지금 어느 단계인지, 낼 자료가 무엇인지 봐요</li><li>한국어가 서툰 의뢰인도 자기 말로 안내를 받아요</li><li>사무소 화면 하나에서 문의·상담·기일·자료를 함께 봐요</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6. 안심 기준 -->
+<section class="safe" id="safe" aria-labelledby="safeT">
+  <p class="huge2" aria-hidden="true">LAWBOM SAFE</p>
+  <div class="safe-in">
+    <h2 id="safeT" class="rv">법률 일이니까,<br><em>사고 안 나는 구조</em>부터 짰어요</h2>
+    <div class="stack rv" aria-hidden="true"><div class="nt"><span class="spk" aria-hidden="true"></span><p><b>변호사님 [승인] 없인</b><br>한 글자도 밖으로 안 나가요</p><span class="orb3" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 12.5l3.2 3.2L17 9"/></svg></span></div><div class="nt"><span class="spk" aria-hidden="true"></span><p><b>실명·전화번호·계좌번호는</b><br>가려서 처리하고 잠가 보관해요</p><span class="orb3" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6.5" y="11" width="11" height="8" rx="2"/><path d="M9 11V8.5a3 3 0 016 0V11"/></svg></span></div><div class="nt"><span class="spk" aria-hidden="true"></span><p><b>광고 규정에 걸릴 표현은</b><br>기획 단계에서 먼저 표시해요</p><span class="orb3" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4l6.5 2.5v5c0 4-2.8 6.9-6.5 8.5-3.7-1.6-6.5-4.5-6.5-8.5v-5z"/><path d="M9.3 12.2l2 2 3.5-3.7"/></svg></span></div><div class="nt"><span class="spk" aria-hidden="true"></span><p><b>전에 상담한 상대방과 겹치면</b><br>예약 확정부터 잠가요</p><span class="orb3" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9.5" cy="9" r="3"/><path d="M4.5 18.5c.6-2.8 2.6-4.3 5-4.3s4.4 1.5 5 4.3"/><path d="M15.5 8.5l4 4M19.5 8.5l-4 4"/></svg></span></div></div>
+    <ul class="safe-list rv">
+      <li><b>승인 없인 발송 0건</b> 글·안내문·답장은 초안까지만 만들어요. 의뢰인 안내, 서면 초안, 콘텐츠 발행 모두 변호사님이 [승인]을 눌러야 밖으로 나가요.</li>
+      <li><b>개인정보는 가려서, 잠가서</b> 실명·전화번호·계좌번호는 가려서 처리하고, 의뢰인 자료는 사무소 화면에서만 열려요.</li>
+      <li><b>광고 규정 검문소</b> 대한변협 변호사 광고 규정에 걸릴 수 있는 표현은 발행 전에 빨간불로 먼저 표시해요. 판단은 변호사님이 하세요.</li>
+      <li><b>이해충돌은 먼저 잠가요</b> 새 상담이 전에 상담·수임한 사람과 이름이 겹치면 예약 확정을 잠가요. 같은 사람인지는 변호사님이 확인하고 푸세요.</li>
+    </ul>
+    <p class="patent rv">로봄의 작동 방식은 특허 출원했어요</p>
+  </div>
+</section>
+
+<!-- 7. 도입 순서 + 자주 묻는 질문 -->
+<section class="steps" aria-labelledby="stepsT">
+  <h2 id="stepsT" class="rv">먼저 써 보실 사무소는<br>이렇게 모셔요</h2>
+  <ol class="rv">
+    <li><b>01</b><strong>사전 신청</strong><span>사무소 이름과 연락처, 관심 있는 일만 남겨 주세요</span></li>
+    <li><b>02</b><strong>함께할 사무소 선정</strong><span>신청해 주신 사무소 중 몇 곳만 골라 먼저 연락드려요</span></li>
+    <li><b>03</b><strong>비밀유지 약속 · 세팅</strong><span>서로 비밀을 지키기로 약속한 뒤, 세 직원을 사무소에 맞게 준비해요</span></li>
+    <li><b>04</b><strong>함께 다듬기</strong><span>써 보시며 불편한 점을 알려 주시면 바로 고쳐 드려요</span></li>
+  </ol>
+</section>
+
+<!--MAG-->
+<section class="magnew" id="magazine" aria-labelledby="magT">
+  <p class="k rv">LAWBOM MAGAZINE</p>
+  <h2 id="magT" class="rv">로봄 매거진</h2>
+  <p class="rv">변호사님이 궁금해하실 마케팅 기준을 칼럼으로 정리해요</p>
+  <ul class="rv"><li><a href="magazine/ai-answer-law-firm.html"><img src="magazine/img/ai-answer-law-firm.webp" alt="" loading="lazy" width="1448" height="1086"><small>AI 검색 노출</small><b>검색창을 넘어 AI가 답하는 시대, 우리 법무법인이 AI 답변에 나오려면?</b><p>AI가 변호사와 법무법인을 추천하는 시대, ChatGPT와 네이버 AI 답변에 법률사무소가 정확히 인용되기 위한 홈페이지·콘텐츠 구조 기준을 정리했습니다.</p></a></li><li><a href="magazine/youtube-views-to-cases.html"><img src="magazine/img/youtube-views-to-cases.webp" alt="" loading="lazy" width="1448" height="1086"><small>유튜브·영상</small><b>변호사 유튜브 조회수는 높은데 왜 실제 수임 문의는 늘지 않을까?</b><p>변호사 유튜브 조회수와 구독자는 늘어나는데 실제 사건 수임으로 이어지지 않는 이유와, 시청자를 진성 의뢰인으로 연결하는 동선 설계법을 정리했습니다.</p></a></li><li><a href="magazine/lawyer-shortform-3-seconds.html"><img src="magazine/img/lawyer-shortform-3-seconds.webp" alt="" loading="lazy" width="1448" height="1086"><small>숏폼 제작</small><b>변호사 숏폼(릴스·쇼츠) 3초 이탈 막는 법: 바쁜 일정에도 통하는 포맷</b><p>변호사 숏폼 영상에서 첫 3초 이탈을 줄이는 기획 기준과, 재판 일정으로 촬영이 어려울 때도 꾸준히 올릴 수 있는 비출연·저부담 포맷을 소개합니다.</p></a></li></ul>
+  <a class="more rv" href="magazine/index.html">칼럼 전체 보기 →</a>
+</section>
+<!--/MAG-->
+<section class="faq" id="faq" aria-labelledby="faqT">
+  <h2 id="faqT" class="rv">자주 묻는 질문</h2>
+  <div class="faq-l">
+    <details><summary>로봄 사전 신청은 무엇인가요, 신청하면 바로 쓸 수 있나요?</summary><p>로봄은 지금 먼저 써 보실 사무소를 모시고 있어요. 신청해 주신 사무소 중 몇 곳만 골라 순서대로 연락드리고, 서로 비밀을 지키기로 약속한 뒤 사무소에 맞게 세팅해 드려요. 써 보시며 불편한 점을 알려 주시면 바로 고쳐 드리며 함께 다듬어 가요. 베타 3개월 동안 AI 직원 프로그램과 광고 운영 대행 기본 패키지, 약 1,000만 원 상당을 무료로 드리고, 홈페이지 제작비와 광고 집행에 들어가는 실비(광고비·서버비 등)만 받아요. AI 사용량은 매달 기본 한도까지 포함되고, 한도를 넘는 사용은 미리 충전해 두신 금액에서 빠져요. 한도와 잔액이 줄면 미리 알려 드려요.</p></details>
+    <details><summary>로봄 법률 마케팅 상담은 무료인가요, 어떤 순서로 진행되나요?</summary><p>네, 로봄의 첫 상담은 무료입니다. 카카오톡 채널 '크리애드', 전화, 메일 중 편한 경로로 문의하시면 현재 사무소 채널 상태와 주력 사건 분야를 먼저 살펴본 뒤, 1차 온라인 미팅(또는 사전 예약 방문 상담)에서 타깃과 예산에 맞는 운영 방향을 안내해 드립니다.</p></details>
+    <details><summary>로봄에서는 숏폼 영상 제작만 따로 맡길 수도 있나요?</summary><p>네, 가능합니다. 로봄은 월간 채널 운영 외에도 변호사 숏폼(릴스·쇼츠) 제작이나 단기 캠페인만 단독으로 진행할 수 있으며, 기존 사무소 톤에 맞춰 기획부터 촬영·편집까지 한 번에 맡기실 수 있습니다.</p></details>
+    <details><summary>변호사님이 영상에 직접 얼굴을 내야 하나요?</summary><p>필수는 아닙니다. 변호사님이 직접 출연하시면 신뢰가 빠르게 쌓이지만, 재판 일정 등으로 출연이 부담스러우실 경우 직원 참여나 캐릭터·모션·음성 내레이션 중심 포맷으로도 전문성이 드러나는 콘텐츠를 제작합니다.</p></details>
+    <details><summary>로봄은 대한변협 변호사 광고 규정을 어떻게 지키나요?</summary><p>로봄은 법률사무소·법무법인 전용 기준을 바탕으로 기획 단계부터 금지·주의 표현(결과 보장·최고·부당 비교 등)을 먼저 점검합니다. 모든 콘텐츠와 광고 문안은 발행 전 반드시 변호사님의 최종 확인을 거쳐 안전하게 집행합니다.</p></details>
+    <details><summary>1인 변호사 사무소와 중대형 법무법인 모두 진행할 수 있나요?</summary><p>네, 가능합니다. 로봄은 사무소 규모에 맞춰 천편일률적인 상품을 권하지 않고, 1인 사무소는 주력 1~2개 분야의 수임 전환 동선에 집중하며 법무법인은 팀별 전문 분야 분리와 통합 브랜딩을 중심으로 운영합니다.</p></details>
+    <details><summary>로봄의 법률 마케팅 비용은 어떻게 정해지나요?</summary><p>진행하시는 채널 범위(유튜브·숏폼·블로그·광고 대행)와 제작 편수, 사무소 목표에 따라 달라집니다. 로봄은 정해진 일괄 단가 대신 현재 단계에서 가장 효율이 높은 구성과 예산을 먼저 제안해 드립니다.</p></details>
+    <details><summary>마케팅 진행 결과 보고는 어떤 방식으로 받나요?</summary><p>로봄은 단순 노출 수나 클릭 수만 나열하지 않고 조회수·유입·실제 상담 문의 전환 흐름과 다음 달 개선 방향을 정리한 리포트를 정기적으로 전달합니다. 매달 어떤 주제가 수임 문의로 이어졌는지 한눈에 확인하실 수 있습니다.</p></details>
+    <details><summary>로봄 계약 기간과 중도 해지, 자료 처리 기준은 어떻게 되나요?</summary><p>로봄 기본 운영은 월 단위로 진행하며 첫 달에 채널 세팅 작업이 들어갑니다. 세팅비는 작업을 시작한 뒤에는 환불되지 않으며, 해지하실 때는 한 달 전에 말씀해 주시면 다음 달부터 운영이 종료됩니다. 계약 종료 후 보관하던 자료 사본은 모두 삭제하며, 단기 프로젝트로 먼저 진행한 뒤 월 운영으로 전환하실 수도 있습니다.</p></details>
+  </div>
+</section>
+
+<!-- 8. 상담 신청 -->
+<section class="ask" id="ask" aria-labelledby="askT">
+  <div class="ask-t">
+    <h2 id="askT" class="rv">같은 시간에<br>사건을 더 볼 여유,<br>먼저 써 보실 사무소를 모셔요</h2>
+    <p class="rv">몇 곳의 사무소만 골라 함께 시작해요. 써 보시며 불편한 점을 알려 주시면 바로 고쳐 드리고, 제품 내용은 서로 비밀을 지키기로 약속한 뒤 보여 드려요.</p>
+    <div class="perk rv" aria-label="베타 사무소 혜택">
+      <p class="perk-h">베타 사무소 혜택 · 3개월</p>
+      <ul>
+        <li><span>AI 직원 프로그램<small><em>에디 · 사무소 알리기와 글 쓰기</em><em>보미 · 밤·주말 첫 상담 접수</em><em>페리 · 기일과 자료 정리</em></small></span><b>무료</b></li>
+        <li><span>광고 운영 대행 기본 패키지<small><em>홈페이지·매거진 관리 · 블로그 · 플레이스 관리</em><em>네이버·구글 검색광고 운영</em><em>법률 광고 규정 점검 · AI 답변 노출 측정</em><em>월 보고</em></small></span><b>무료</b></li>
+      </ul>
+      <p class="perk-sum">3개월 합계 <strong>약 1,000만 원 상당 무료</strong></p>
+      <p class="perk-s">홈페이지 제작비와 광고비·서버비 같은 실비만 받아요.</p>
+    </div>
+    <form class="form rv" id="form" novalidate>
+      <label>사무소 이름<input name="office" autocomplete="organization" placeholder="예: 법률사무소 ○○" required></label>
+      <label><span>홈페이지·블로그 주소 <span class="opt">(있으면)</span></span><input name="site" type="url" inputmode="url" autocomplete="url" placeholder="예: https://○○law.com"></label>
+      <label>성함·직함<input name="name" autocomplete="name" placeholder="예: 홍길동 변호사" required></label>
+      <label>연락처<input name="tel" type="tel" autocomplete="tel" placeholder="010-0000-0000" required></label>
+      <label><span>이메일 <span class="opt">(계약서를 보내 드릴 곳)</span></span><input name="email" type="email" autocomplete="email" placeholder="예: lawyer@○○law.com"></label>
+      <fieldset><legend>먼저 써 보고 싶은 일 (여러 개 골라도 돼요)</legend>
+        <label class="ck"><input type="checkbox" name="want" value="에디(AI 답변 노출·글)">에디 · 알리기</label>
+        <label class="ck"><input type="checkbox" name="want" value="보미(밤·주말 상담 접수)">보미 · 상담 접수</label>
+        <label class="ck"><input type="checkbox" name="want" value="페리(기일·자료 정리)">페리 · 기일·자료 정리</label>
+      </fieldset>
+      <label>베타에 참여하고 싶은 이유<textarea name="why" rows="4" placeholder="예: 밤에 오는 상담을 놓쳐요, 기일 관리가 버거워요 등 지금 사무소의 고민을 편하게 적어 주세요" required></textarea></label>
+      <div class="agree">
+        <p class="agree-t">베타 참여 약속</p>
+        <label class="ag"><input type="checkbox" name="ag_feedback" required><span><b>(필수)</b> 베타 기간에는 로봄을 실제 업무에 써 보고, 불편한 점과 고칠 점을 알려 주시며 제품을 함께 다듬는 데 협조합니다.</span></label>
+        <label class="ag"><input type="checkbox" name="ag_cost" required><span><b>(필수)</b> 베타 기간에 AI 직원(에디·보미·페리) 프로그램 이용료와 광고 운영 대행 비용은 무료이며, 홈페이지 제작비(미리 안내), 광고 집행에 들어가는 실비(광고비·서버비 등), 매달 기본 한도를 넘는 AI 사용량 실비(미리 충전한 금액에서 차감)는 사무소가 부담하는 데 동의합니다.</span></label>
+        <label class="ag"><input type="checkbox" name="ag_contract" required><span><b>(필수)</b> 참여 사무소로 정해지면 비밀유지 계약서와 베타 참여 약정서에 서명한 뒤 시작합니다.</span></label>
+        <label class="ag"><input type="checkbox" name="ag_privacy" required><span><b>(필수)</b> 개인정보 수집·이용에 동의합니다. <details class="ag-d"><summary>자세히</summary><p>수집 항목: 사무소 이름, 홈페이지 주소, 성함·직함, 연락처, 이메일, 참여 이유<br>이용 목적: 베타 참여 사무소 선정과 연락<br>보관 기간: 신청일로부터 1년, 또는 삭제를 요청하실 때까지(선정되지 않은 사무소는 결과를 알려 드린 뒤 지체 없이 지워요)<br>동의하지 않으실 수 있지만, 그 경우 사전 신청을 받을 수 없어요.</p></details></span></label>
+      </div>
+      <button class="btn" type="submit">사전 신청하기</button>
+      <p class="fine" id="formFine">보내 주신 신청서를 꼼꼼히 읽고, 함께할 사무소로 정해지면 먼저 연락드려요.</p>
+    </form>
+    <p class="alt rv">전화 <a href="tel:01020682055">010-2068-2055</a> · 메일 <a href="mailto:gndesigner13@naver.com">gndesigner13@naver.com</a></p>
+  </div>
+  <div class="phone big ask-ph" aria-hidden="true"><div class="ask-logo"><b>LAWBOM</b><video class="mv ask-wave" src="img/wave-trio.mp4" poster="img/wave-trio.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><small>같은 시간에 사건을 더 볼 여유</small></div></div>
+</section>
+</main>
+
+<footer class="ft">
+  <p><b>로봄 LAWBOM</b> · 운영 크리애드(CREAD) · 대표 유연선 · 사업자등록번호 145-63-00782</p>
+  <p>인천광역시 연수구 인천타워대로 323, A동 동층 801-802호 AB-024 (송도동, 송도 센트로드)</p>
+  <p>카카오톡 채널 '크리애드' · 010-2068-2055 · gndesigner13@naver.com</p>
+  <p>로봄은 법률 상담·법률 판단을 하지 않으며, 모든 법률 판단과 공개·발송은 변호사가 직접 합니다.</p>
+  <p>특허 출원 10-2026-0257896 · 10-2026-0257897</p>
+  <p>© 2026 CREAD. All rights reserved.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/site.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
