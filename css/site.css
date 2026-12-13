@@ -709,3 +709,6 @@ body.splashing{overflow:hidden}
 
 /* 12/12 연선: 에디 팔이 잘리지 않게 다시 자르고 오른쪽으로 조금 */
 .trio .c1 .hv{transform:translateX(7%)}
+
+/* 12/13 견본 홈페이지에서 보미 직접 써 보기 링크 */
+.try-bomi{display:inline-block;margin-top:18px;font-weight:700;color:var(--blue)}
